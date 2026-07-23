@@ -1,6 +1,6 @@
 import { useState } from "react";
-import "./design-system/styles.css";
-import { Badge, Button, Card, Chip, SectionHead } from "./design-system/components/core";
+import "../../design-system/styles.css";
+import { Badge, Button, Card, Chip, SectionHead } from "../../design-system/components/core";
 
 interface Note {
   id: string;
